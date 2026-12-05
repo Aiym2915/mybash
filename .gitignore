@@ -1,0 +1,15 @@
+*.o
+*.d
+mysh
+mybash
+*.out
+*.log
+*.tmp
+*.swp
+*~
+tests/lexer_test
+tests/parser_test
+tests/jobs_test
+tests/job_control_test
+core
+core.*
